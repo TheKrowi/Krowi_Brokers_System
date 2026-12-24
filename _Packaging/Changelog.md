@@ -1,7 +1,7 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
-## 3.1
+## 3.1 - 2026-12-24
 ### Fixed
 - With ElvUI Options disabled, the right-click menu on an ElvUI bar opens again instead of giving an error
 - The right-click menu opens without an error when the addon is shown somewhere other than on a Titan Panel bar
