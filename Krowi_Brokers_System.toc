@@ -1,8 +1,8 @@
-## Interface: 120000, 110207, 50503, 20505, 11508
+## Interface: 120107, 50504, 20506, 11509
 ## Title: Krowi's Brokers |cFF1D92C2[System]|r
 ## X-Prefix: KrowiBSY
 ## X-Acronym: KBSY
-## Version: 3.0
+## Version: 3.1
 ## Author: Krowi-Frostmane EU
 ## SavedVariables: KrowiBSY_Options, KrowiBSY_SavedData
 ## LoadSavedVariablesFirst: 1
