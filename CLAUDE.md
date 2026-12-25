@@ -33,7 +33,7 @@ The baseline review (2026-10-17) found one hazard plausible on Retail 12.x but c
 
 ## Localization
 
-`Localization/enUS.lua` and `Shared.lua`, no other locales, so every client shows English. The code is above the `AUTOGENTOKEN` marker (line 4) and the CurseForge export below it; every release replaces everything below the marker with a fresh export. New strings go below the marker, and Krowi has to add them on the CurseForge localization page too (`Shared.lua:1` links it), or the next release drops them. The stat labels `Min`, `Avg`, `Max`, `Current`, `Home`, `World`, `In`, `Out` and the latency labels `MS` and `Latency` are looked up through variables (`AddStatItem`, `LatencyLabelType`); they are not unused. `Shared.lua` sets `addon.L` last.
+`Localization/enUS.lua` and `Shared.lua`, no other locales, so every client shows English. The code is above the `AUTOGENTOKEN` marker (line 4) and the CurseForge export below it. New strings go below the marker; the `krowi:localization` skill syncs them with CurseForge (`Shared.lua:1` links the page). The stat labels `Min`, `Avg`, `Max`, `Current`, `Home`, `World`, `In`, `Out` and the latency labels `MS` and `Latency` are looked up through variables (`AddStatItem`, `LatencyLabelType`); they are not unused. `Shared.lua` sets `addon.L` last.
 
 ## Code style
 
@@ -47,7 +47,7 @@ Match the file you are editing:
 
 ## Testing in game
 
-`.vscode/settings.json` fsdeploys on every save (`deployWorkspaceOnSave`) to `_retail_`, `_classic_`, `_classic_era_`, `_ptr_` and `_classic_era_ptr_`. Its nodes exclude `.claude` and `docs` (and `References`, which does not exist), so a save no longer copies a worktree's files into the AddOns folder, but it still redeploys the main checkout over a worktree deploy. Before an in-game check, run the kit's `Deploy.ps1 -WhatIf` and deploy, then `/reload` and `Read-GameErrors.ps1` (see `WowAddons.md`, Closing the loop with the game). The addon needs a broker display: Titan Panel is installed on every client, ElvUI on Classic, Era and the PTR. Hover for the tooltip (with Shift, Alt and Ctrl) and right-click for the menu; Ctrl+Shift+left-click toggles CPU profiling and reloads the UI.
+fsdeploy is uninstalled (2026-10-21), so a save no longer deploys; `.vscode/settings.json` still holds its dead nodes. Before an in-game check, run the kit's `Deploy.ps1 -WhatIf` and deploy, then `/reload` and `Read-GameErrors.ps1` (see `WowAddons.md`, Closing the loop with the game). The addon needs a broker display: Titan Panel is installed on every client, ElvUI on Classic, Era and the PTR. Hover for the tooltip (with Shift, Alt and Ctrl) and right-click for the menu; Ctrl+Shift+left-click toggles CPU profiling and reloads the UI.
 
 ## Git and release
 
